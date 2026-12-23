@@ -115,7 +115,7 @@ void drawUI(AppState &state) {
   ImGui::Text("Parametres de simplification");
   ImGui::Separator();
 
-  bool resChanged = ImGui::SliderInt("Resolution R", &state.resolution, 2, 100);
+  bool resChanged = ImGui::SliderInt("Resolution R", &state.resolution, 2, 128);
   ImGui::Checkbox("Mise a jour automatique", &state.autoUpdate);
 
   bool clicked = ImGui::Button("Relancer la simplification");
